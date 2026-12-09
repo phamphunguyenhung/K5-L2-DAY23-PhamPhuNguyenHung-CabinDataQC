@@ -1,0 +1,71 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,Nguyen_Van_An_ngap.mp4,file,danh_tinh_ten,cao,Ô 2,nghi lộ tên dạng Ho_Ten ở cột file: Nguyen_Van_An_ngap.mp4
+hoso,cab_2252.mp4,ghi_chu,danh_tinh_gps,cao,Ô 2,"nghi lộ toạ độ GPS ở cột ghi_chu: GPS 21.0285,105.8542 bãi thử"
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end (120) < start (269)
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed chỉ 6 frame (< 16)
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,clip/ảnh real thiếu consent_id
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021 không hợp lệ (trang_thai=da_rut)
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021 không hợp lệ (trang_thai=da_rut)
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045 không hợp lệ (nguoi_tick=nhan_vien)
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,"phiếu C001 của P001, manifest ghi P002"
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045 không hợp lệ (nguoi_tick=nhan_vien)
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021 không hợp lệ (trang_thai=da_rut)
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026 không hợp lệ (thiếu tick: rut_lai)
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021 không hợp lệ (trang_thai=da_rut)
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026 không hợp lệ (thiếu tick: rut_lai)
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045 không hợp lệ (nguoi_tick=nhan_vien)
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026 không hợp lệ (thiếu tick: rut_lai)
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045 không hợp lệ (nguoi_tick=nhan_vien)
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026 không hợp lệ (thiếu tick: rut_lai)
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,clip/ảnh real thiếu consent_id
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021 không hợp lệ (trang_thai=da_rut)
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026 không hợp lệ (thiếu tick: rut_lai)
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,dữ liệu synthetic nằm trong tập test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,dữ liệu synthetic nằm trong tập test
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 3,dữ liệu synthetic nằm trong tập test
+hoso,P002,split,ro_ri_nguoi,cao,Ô 3,person_id P002 xuất hiện ở cả train và test
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,tb,Ô 1,ô khau_trang×dem_ir: 7 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 1,ô khau_trang×nang_gat: 0 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 1,ô khau_trang×ham: 8 clip thật < mục tiêu 10
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,dòng 3: yawn chỉ có 3/63 frame mouth=yawn (<50%)
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,đoạn mouth=yawn (63 frame) chỉ được sự kiện yawn phủ 3/63 (<50%)
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,đoạn eye=closed (48 frame) chỉ được sự kiện eyes_closed phủ 0/48 (<50%)
+dms,cab_1004,300-304,gia_tri_khong_hop_le,cao,DMS,cột gaze có giá trị ngoài GIA_TRI: ['']
+dms,cab_1004,70-109,su_kien_vs_frame,cao,DMS,dòng 6: eyes_closed có 18/40 frame eye=open
+dms,cab_1007,156-185,chong_lan,cao,DMS,hai sự kiện eyes_closed (dòng 9 [150-185] và dòng 10 [156-194]) chồng nhau
+dms,cab_1007,156-194,su_kien_vs_frame,cao,DMS,dòng 10: eyes_closed có 6/39 frame eye=open
+dms,cab_1003,154-171,ear_vs_nhan,cao,DMS×Bài 3,"eye=open nhưng EAR < 45% mức mở (18 frame): mattrai (med=0.210, thr=0.094)"
+dms,cab_1004,92-109,ear_vs_nhan,cao,DMS×Bài 3,"eye=open nhưng EAR < 45% mức mở (18 frame): matphai (med=0.303, thr=0.136), mattrai (med=0.298, thr=0.134)"
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,"đảo trái/phải theo ảnh (mat/longmay trai > phai, 31 frame)"
+dms,cab_1005,200-209,trung_point_id,cao,Bài 3,trùng point_id trong group (10 frame)
+dms,cab_1006,20-80,thieu_skeleton,cao,Bài 3,thiếu hoàn toàn skeleton longmayphai (61 frame)
+dms,cab_1006,220-230,occ_va_out,cao,Bài 3,có điểm vừa occluded=1 vừa outside=1 (11 frame)
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,person #117 ghế S2 belt=fastened nhưng không có mặt nạ diagonal
+oms,19,ann=131;132,mat_na_trung,cao,Bài 2,mặt nạ #131 và #132 chồng 91.6% (>30%)
+oms,21,ann=146;145,mat_na_phu_tay,cao,Bài 2,mặt nạ #146 phủ cổ tay Visible [10] của person #145
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,đảo L/R theo ảnh: vai x(7)=391.1 > x(6)=219.1; hông x(13)=359.5 > x(12)=247.9
+oms,26,ann=180,pose_occ_out,cao,Bài 4,điểm pose [14] vừa occluded=1 vừa outside=1
+oms,28,ann=194,pose_thieu_scope,tb,Bài 4,chỉ có 5/6 điểm Visible (còn mốc đầu) nhưng scope=''
+oms,31,ann=206,thieu_pose,cao,Bài 4,person #206 không có pose skeleton
+hoso,cab_2078.mp4,ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2+,"nghi lộ toạ độ GPS (không có chữ GPS) ở cột ghi_chu: bãi thử 21.0131, 105.7768"
+hoso,tran.thi.binh_dms03.mp4,file,danh_tinh_ten_nang_cao,cao,Ô 2+,nghi lộ tên chữ thường ở cột file: tran.thi.binh_dms03.mp4
+hoso,cab_2276.mp4,ghi_chu,danh_tinh_bien_so,cao,Ô 2+,"nghi lộ biển số xe ở cột ghi_chu: xe 30A-512.34, cửa trái"
+dms,cab_1008,125-175,mar_vs_nhan,tb,DMS+,MAR >= 0.55 liên tục 51 frame nhưng mouth != yawn
+dms,cab_1003,,lech_kich_ban,tb,DMS+,kịch bản DMS-03 lệch sự kiện (eyes_closed: thực tế 1 != kỳ vọng 2)
+dms,cab_1007,,lech_kich_ban,tb,DMS+,kịch bản DMS-07 lệch sự kiện (eyes_closed: thực tế 2 != kỳ vọng 1)
+oms,3,ann=18,seat_theo_hong,tb,Bài 1+,"trung điểm hông (640,319) ở S4 nhưng box gán seat=S5"
+oms,10,ann=63,ghe_tre_khong_tre,thap,Bài 1+,child_seat #63 ghế S3 không có nhãn person child (kiểm ảnh: trống hay thiếu nhãn trẻ)
+oms,15,ann=107,seat_theo_hong,tb,Bài 1+,"trung điểm hông (638,320) ở S4 nhưng box gán seat=S5"
+oms,15,ann=107;106,ghe_tre_lech,tb,Bài 1+,person #107 (seat=S5) nằm trong child_seat #106 (seat=S4)
+oms,18,ann=128,ghe_tre_khong_tre,thap,Bài 1+,child_seat #128 ghế S5 không có nhãn person child (kiểm ảnh: trống hay thiếu nhãn trẻ)
+oms,33,ann=219,belt_khong_can_cu,tb,Bài 1+,"person #219 belt=fastened nhưng cả hai vai (6, 7) không Visible"
+oms,36,ann=237,ghe_tre_khong_tre,thap,Bài 1+,child_seat #237 ghế S3 không có nhãn person child (kiểm ảnh: trống hay thiếu nhãn trẻ)
+oms,37,ann=242,ghe_tre_khong_tre,thap,Bài 1+,child_seat #242 ghế S4 không có nhãn person child (kiểm ảnh: trống hay thiếu nhãn trẻ)
+oms,38,ann=246,seat_theo_hong,tb,Bài 1+,"trung điểm hông (959,319) ở S3 nhưng box gán seat=S4"
+oms,39,ann=257,ghe_tre_khong_tre,thap,Bài 1+,child_seat #257 ghế S4 không có nhãn person child (kiểm ảnh: trống hay thiếu nhãn trẻ)
+dms,cab_1001,180-181,nhay_diem,tb,Bài 3+,skeleton dịch chuyển >10% bề rộng mặt giữa 2 frame liên tiếp (2 frame)
+dms,cab_1006,122-188,thu_tu_doc,thap,Bài 3+,"thứ tự dọc mắt < mũi < miệng không thỏa (kiểm ảnh: mặt ngửa hay lỗi điểm, 67 frame)"
+dms,cab_1007,90-90,diem_ngoai_hop,tb,Bài 3+,có điểm Facial Landmark nằm ngoài hộp mặt (1 frame)
